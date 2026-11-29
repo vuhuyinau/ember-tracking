@@ -29,7 +29,7 @@ b, strong { font-weight: 700; }
 /* top bar */
 .top { background: var(--navy); border-bottom: 1px solid #24467A; }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
-.top img { height: 42px; width: auto; }
+.top .brand { color: #fff; font-weight: 800; font-size: 20px; letter-spacing: -0.3px; text-decoration: none; }
 .top nav { display: flex; gap: 20px; font-size: 15px; font-weight: 600; }
 .top nav a { color: #C5D3E0; text-decoration: none; }
 .top nav a:hover { color: #fff; }
@@ -133,7 +133,7 @@ details p { color: var(--soft); margin-top: 10px; font-size: 16px; }
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
 .about p, .about li { color: var(--soft); font-size: 16px; }
 .about ul { padding-left: 20px; display: grid; gap: 6px; }
-footer { background: var(--navy); color: #AFC0D2; padding: 34px 0 90px; font-size: 14px; }
+footer { background: var(--navy); color: #AFC0D2; padding: 34px 0 48px; font-size: 14px; }
 footer .wrap { display: grid; gap: 10px; }
 footer a { color: var(--sky); }
 footer b { color: #fff; }
@@ -153,12 +153,12 @@ footer b { color: #fff; }
 
 <header class="top">
   <div class="wrap">
-    <img src="img/vu_logo_white.svg" alt="Victoria University, Melbourne Australia">
+    <a href="https://vuhuyinau.github.io/" class="brand">Huy Vu</a>
     <nav aria-label="Sections">
       <a href="#ai">Inside the AI</a>
       <a href="#findings">Findings</a>
       <a href="#faq">FAQ</a>
-      <a href="#vote" class="v">Vote</a>
+      <a href="https://vuhuyinau.github.io/" class="v">← All projects</a>
     </nav>
   </div>
 </header>
@@ -167,7 +167,7 @@ footer b { color: #fff; }
   <div class="wrap">
     <span class="kicker">BUSHFIRE SAFETY × AI</span>
     <h1 class="ttl">Video-Based Ember Generation and Speed Analysis from Vegetation Faults in Overhead Powerline Networks</h1>
-    <p class="sub">You’ve seen the poster. Here’s the full story: both videos, what the AI found, and what it means for keeping powerlines from starting fires. <b>If it’s worth your time, there’s a People’s Choice vote at the end.</b></p>
+    <p class="sub">The full story: both videos, what the AI found, and what it means for keeping powerlines from starting fires.</p>
 
     <div class="vlabel"><h2>1 · Watch it step by step</h2><span>1 min · partly slowed down</span></div>
     <div class="player" id="watch">
@@ -317,20 +317,6 @@ footer b { color: #fff; }
   </div>
 </section>
 
-<section class="s" id="vote">
-  <div class="wrap">
-    <div class="vote">
-      <p class="h">Worth it? Vote for it.</p>
-      <p>This project is in the People’s Choice award at the WISE × VINES STEM Design Expo, Thursday 19 November. Votes are counted at 2:30 pm.</p>
-      <div class="how">
-        <ol>
-          <li>Scan the <b>People’s Choice</b> voting QR code displayed at the Expo.</li>
-          <li>Vote for <b>Video-Based Ember Generation and Speed Analysis from Vegetation Faults in Overhead Powerline Networks</b> (Huy Vu).</li>
-        </ol>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="s alt">
   <div class="wrap about">
@@ -348,13 +334,13 @@ footer b { color: #fff; }
 
 <footer>
   <div class="wrap">
+    <p><a href="https://vuhuyinau.github.io/">← Back to all projects</a></p>
     <p><b>Video data:</b> Powerline Bushfire Safety Program, Victorian Government (Vegetation Conduction Ignition Test program, 2014–15). Footage modified: greyed out and annotated.</p>
     <p><b>Fire risk:</b> fire probabilities from the Vegetation Conduction Ignition Test report (Marxsen Consulting).</p>
     <p><b>Kilmore East fire:</b> 119 deaths, <a href="https://knowledge.aidr.org.au/resources/bushfire-black-saturday-victoria-2009/">AIDR Knowledge Hub</a>; $494 million class-action settlement approved by the Supreme Court of Victoria, 2014 (<a href="https://www.lawyersweekly.com.au/news/15900-black-saturday-class-action-settlement-a-record">Lawyers Weekly</a>).</p>
   </div>
 </footer>
 
-<a class="sticky" href="#vote">Vote for this project</a>
 
 </body>
 </html>
